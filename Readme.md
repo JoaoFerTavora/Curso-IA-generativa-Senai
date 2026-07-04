@@ -17,3 +17,7 @@ Testar versionamento
 - git status
 
 - git add or git.
+
+- git restore recupera arquivos para a versâo anterior
+
+- git commit (can be fix, shore or feat)
